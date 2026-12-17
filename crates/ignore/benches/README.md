@@ -46,8 +46,8 @@ covering parent-matcher reuse when Ruff receives multiple directory arguments.
 file-type matchers as a control for their more common empty configuration.
 The `build_*` and `match_*` microbenchmarks help distinguish compilation and
 matching costs from filesystem traversal.
-The single-pattern cases cover bytecode exclusions, the directory whitelist
-used in Ruff's and uv's root `.ignore` files, and ty's vendored-typeshed whitelist.
+The single-pattern cases cover bytecode exclusions, the directory include list
+used in Ruff's and uv's root `.ignore` files, and ty's vendored-typeshed include list.
 `build_single_directory_whitelist` builds that single-rule matcher from an
 already populated builder.
 The `*gitignore_only*` controls remove `.ignore` and `.git/info/exclude`, covering

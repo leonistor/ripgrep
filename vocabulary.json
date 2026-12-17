@@ -1,0 +1,32 @@
+{
+  "corpus": [
+    "**/*.md"
+  ],
+  "exclude": [
+    "CHANGELOG.md",
+    ".github/**",
+    "benchsuite/**",
+    "**/*.rs",
+    "vocabulary.json",
+    "CONTRIBUTING.md"
+  ],
+  "terms": [
+    {
+      "canonical": "include glob",
+      "means": "a glob that selects matching files; also a negated ignore rule that re-includes a path",
+      "retires": [
+        "whitelist"
+      ],
+      "notes": "replaces the old whitelist wording in the docs; code identifiers keep their names"
+    },
+    {
+      "canonical": "exclude glob",
+      "means": "a glob that skips matching files (a negated glob, or --type-not for file types)",
+      "retires": [
+        "blacklist"
+      ],
+      "notes": "replaces the old blacklist wording in the docs; code identifiers keep their names"
+    }
+  ],
+  "allow": []
+}

@@ -238,7 +238,7 @@ with the following contents:
 
 ripgrep treats `.ignore` files with higher precedence than `.gitignore` files
 (and treats `.rgignore` files with higher precedence than `.ignore` files).
-This means ripgrep will see the `!log/` whitelist rule first and search that
+This means ripgrep will see the `!log/` include rule first and search that
 directory.
 
 Like `.gitignore`, a `.ignore` file can be placed in any directory. Its rules
@@ -312,9 +312,9 @@ $ rg lexopt -G '*.toml' -g '*.toml'
 ```
 
 Interestingly, reversing the order of the globs in this case will match
-nothing, since the presence of at least one non-blacklist glob will institute a
+nothing, since the presence of at least one include glob will institute a
 requirement that every file searched must match at least one glob. In this
-case, the blacklist glob takes precedence over the previous glob and prevents
+case, the exclude glob takes precedence over the previous glob and prevents
 any file from being searched at all!
 
 
@@ -357,7 +357,7 @@ or you could just use the C file type:
 $ rg 'int main' -tc
 ```
 
-Just as you can write blacklist globs, you can blacklist file types too:
+Just as you can write exclude globs, you can exclude file types too:
 
 ```
 $ rg lexopt --type-not rust

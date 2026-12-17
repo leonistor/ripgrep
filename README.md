@@ -60,7 +60,7 @@ for a very detailed comparison with more benchmarks and analysis.
 | [ack](https://github.com/beyondgrep/ack3) | `ack -w '[A-Z]+_SUSPEND'` | 2677 | 2.935s (35.94x) |
 
 Here's another benchmark on the same corpus as above that disregards gitignore
-files and searches with a whitelist instead. The corpus is the same as in the
+files and searches with an explicit include list instead. The corpus is the same as in the
 previous benchmark, and the flags passed to each command ensure that they are
 doing equivalent work:
 
